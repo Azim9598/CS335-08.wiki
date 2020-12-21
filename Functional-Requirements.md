@@ -6,7 +6,11 @@ Welcome to the CS335-08 wiki!
 5. the system should be able to show the available seats that are yet to be booked.
 6. the system should allow the user to select the seat he/she want.
 7. the system should allow the system administrator to add new routes or new buses. 
-8. the system should be able to integrate with mobile (m-pesa, tigo pesa, halopesa, etc) and/or bank payment systems. 
+8. the system should be able to integrate with mobile (m-pesa, tigo pesa, halopesa,t-pesa etc) and/or bank payment systems. 
 9. the system should allocate bus fare prices based on the standard prices provided by the ministry concerned.
-10. the system should provide overall reports to the company manager
-11. the system should allow
+10. the system should provide overall reports to the company manager.
+11. the system should allow the user to pay for more than one route.
+12. the system should allow registration and login for the user/customer.
+13.the system should be able to show the available unresearved seats.
+14.the system should be able to show the confirmatory section for the payment.
+
