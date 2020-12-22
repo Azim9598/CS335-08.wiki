@@ -6,3 +6,6 @@
 6. The system should be able to integrate with the existing systems.
 7. The interactions between the user and the system must not exceed 3 seconds.
 8. the system should be accessed responsively across the devices.
+9.The system should provide easy ticket reservation environment for user with self-directed
+10.The system should have user friendly interfaces to navigate through the system easily
+ 
