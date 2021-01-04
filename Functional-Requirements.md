@@ -13,7 +13,7 @@ Welcome to the CS335-08 wiki!
 12. the system should allow registration and login for the user/customer.
 13.the system should be able to show the available unreserved seats.
 14.the system should be able to show the confirmatory section for the payment.
-15.The system should provide SMS and E-mail notification to verify the reservation
-16.System should be able to create user accounts for several users 
-17.System should be able to keep records with customer details 
-18.System should be able to show the route direction map for each user perception
+15.The system should provide SMS and E-mail notification to verify the reservation.
+16.System should be able to create user accounts for several users. 
+17.System should be able to keep records with customer details.
+18.System should be able to show the route direction map for each user perception.
