@@ -6,5 +6,6 @@ PROJECT RISKS
 
 POSSIBLE SOLUTIONS
 
+![](https://github.com/Azim9598/CS335-08/blob/Image/wiki_images/RISKS%20SOLUTIONS.PNG)
 
 
