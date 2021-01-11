@@ -1,1 +1,2 @@
  DATABASE LOGICAL DESIGN
+![](https://github.com/Azim9598/CS335-08/blob/Image/wiki_images/BUS%20TICKETING%20ERD.png)
