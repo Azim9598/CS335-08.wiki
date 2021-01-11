@@ -13,3 +13,8 @@
 13.	Produce a prototype for system testing.
 14.	Deploy the system to the live host.
 15.	Prepare maintenance planning.
+
+
+TASK DEPENDENCIES
+
+![](https://github.com/Azim9598/CS335-08/blob/Image/wiki_images/TASK%20DEPENDENCIES.PNG)
