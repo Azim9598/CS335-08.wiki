@@ -1,7 +1,7 @@
 1.	Develop a work plan and staffing the project.
 2.	Gathering user requirements.
 3.	Construct the system requirements documents.
-4.	Logical design of the interface.
+4.	Logical design of the interfaces.
 5.	Logical design of the database.
 6.	Design features included in the customer tickets.
 7.	Create the web interface for the system.
